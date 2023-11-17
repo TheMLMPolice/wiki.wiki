@@ -1,1 +1,1 @@
-# Welcome to ✨ TheMLMPolice Wiki ✨ 
+# ✨ Welcome to TheMLMPolice Wiki ✨ 
